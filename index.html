@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proposal Surprise</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Handlee&display=swap" rel="stylesheet">
+<style>
+  *{margin:0; padding:0; box-sizing:border-box;}
+  body, html{width:100%; height:100%; font-family: 'Poppins', sans-serif;}
+  .page{width:100%; height:100vh; display:flex; justify-content:center; align-items:center; flex-direction:column; transition: all 0.5s ease;}
+
+  /* Page 1 */
+#page1 {
+  background-color: #4169E1; 
+  color: white; 
+  text-align: center;
+}
+#page1 h1 {
+  font-family: 'Dancing Script', cursive; 
+  font-size: 2rem; 
+  margin-bottom: 20px;
+}
+#countdown {
+  font-size: 6rem; 
+  font-weight: bold;
+}
+
+/* Page 2,3,4,5 */
+#page2, #page3, #page4, #page5 {
+  background-color: white; 
+  font-family: 'Handlee', cursive;
+  color: black; 
+  display: none; 
+  position: relative; 
+  overflow: hidden;
+}
+
+/* Hearts animation */
+.hearts {
+  position: absolute; 
+  width: 10px; 
+  height: 10px; 
+  background: red; 
+  border-radius: 50%; 
+  animation: floatUp 5s linear infinite;
+}
+@keyframes floatUp {
+  0% { transform: translateY(100vh); }
+  100% { transform: translateY(-50px); }
+}
+
+/* Page 5 content */
+#page5 {
+  display: none;
+  background-color: white; 
+  text-align: center; 
+  position: relative;
+}
+#page5 .content img {
+  width: 150px; 
+  margin-bottom: 20px;
+}
+#page5 h2 {
+  font-size: 2rem; 
+  margin-bottom: 10px;
+}
+#page5 p {
+  font-size: 0.9rem; 
+  margin-bottom: 20px;
+}
+#yesBtn5, #noBtn5 {
+  padding: 10px 20px; 
+  margin: 0 10px; 
+  border: none; 
+  border-radius: 5px; 
+  font-size: 1rem; 
+  cursor: pointer;
+}
+#yesBtn5 {
+  background-color: red; 
+  color: white; 
+  transform: scale(1); /* Yes button initially small */
+}
+#noBtn5 {
+  background-color: gray; 
+  color: white;
+}
+
+/* Page 6 */
+#page6 {
+  display: none;
+  background-color: pink; 
+  text-align: center; 
+  position: relative;
+}
+#page6 .content img {
+  width: 200px; 
+  margin-bottom: 20px; 
+  border-radius: 15px;
+}
+#page6 h1 {
+  font-family: 'Dancing Script', cursive; 
+  font-size: 3rem; 
+  color: white; 
+  text-shadow: 2px 2px 5px red; 
+  margin-bottom: 10px;
+}
+#page6 h2 {
+  font-size: 1.5rem; 
+  color: white; 
+  margin-bottom: 10px;
+}
+#page6 p {
+  font-size: 0.9rem; 
+  color: white; 
+  margin-bottom: 20px;
+}
+#nextBtn6 {
+  padding: 10px 25px; 
+  font-size: 1.2rem; 
+  border: none; 
+  border-radius: 10px; 
+  background-color: red; 
+  color: white; 
+  cursor: pointer;
+}
+
+  .content{text-align:center; z-index:1; position:relative;}
+  .content img{width:150px; margin-bottom:20px;}
+  .content h2{font-size:2rem; margin-bottom:10px;}
+  .content p{font-size:0.9rem; margin-bottom:20px;}
+  .buttons button{
+    padding:10px 20px; margin:0 10px; border:none; border-radius:5px; font-size:1rem; cursor:pointer;
+  }
+  #yesBtn, #yesBtn3, #yesBtn4, #yesBtn5 {
+  background-color: red; /* লাল বাটন */
+  color: #ffffff; /* লেখার রং কালো */
+}
+
+#noBtn, #noBtn3, #noBtn4, #noBtn5 {
+  background-color: blue; /* লাল বাটন */
+  color: black; /* লেখার রং কালো */
+}
+</style>
+</head>
+<body>
+
+<!-- Page 1 -->
+<div class="page" id="page1">
+  <h1>Get ready for something special...Pichhi😘</h1>
+  <div id="countdown">5</div>
+</div>
+
+<!-- Page 2 -->
+<div class="page" id="page2">
+  <div class="hearts" style="left:20%; animation-delay:0s;"></div>
+  <div class="hearts" style="left:40%; animation-delay:1s;"></div>
+  <div class="hearts" style="left:60%; animation-delay:2s;"></div>
+  <div class="hearts" style="left:80%; animation-delay:3s;"></div>
+
+  <div class="content">
+    <img src="dudu.gif" alt="love gif">
+    <h2>Will you be mine? 🥺</h2>
+    <p>Just say yes if your heart agrees ❤️</p>
+    <div class="buttons">
+      <button id="yesBtn">Yes</button>
+      <button id="noBtn">No</button>
+    </div>
+  </div>
+</div>
+
+<!-- Page 3 -->
+<div class="page" id="page3">
+  <div class="hearts" style="left:15%; animation-delay:0s;"></div>
+  <div class="hearts" style="left:35%; animation-delay:1s;"></div>
+  <div class="hearts" style="left:55%; animation-delay:2s;"></div>
+  <div class="hearts" style="left:75%; animation-delay:3s;"></div>
+
+  <div class="content">
+    <img src="dudu1.gif" alt="love gif">
+    <h2>Think again🙁</h2>
+    <p>Love is tricky, just like this surprise 😉❤️</p>
+    <div class="buttons">
+      <button id="yesBtn3">Yes</button>
+      <button id="noBtn3">No</button>
+    </div>
+  </div>
+</div>
+
+<!-- Page 4 -->
+<div class="page" id="page4">
+  <div class="hearts" style="left:25%; animation-delay:0s;"></div>
+  <div class="hearts" style="left:50%; animation-delay:1s;"></div>
+  <div class="hearts" style="left:75%; animation-delay:2s;"></div>
+
+  <div class="content">
+    <img src="dudu2.gif" alt="love gif">
+    <h2>Are you sure..?</h2>
+    <p style="font-size:0.9rem;">Take a moment to think 💖</p>
+    <div class="buttons">
+      <button id="yesBtn4">Yes</button>
+      <button id="noBtn4">No</button>
+    </div>
+  </div>
+</div>
+
+<!-- Page 5 -->
+<div class="page" id="page5" style="display:none;">
+  <div class="hearts" style="left:20%; animation-delay:0s;"></div>
+  <div class="hearts" style="left:50%; animation-delay:1s;"></div>
+  <div class="hearts" style="left:80%; animation-delay:2s;"></div>
+
+  <div class="content">
+    <img src="dudu3.gif" alt="love gif">
+    <h2>Do you love me?</h2>
+    <p style="font-size:0.9rem;">Click carefully 😫💖</p>
+    <div class="buttons">
+      <button id="yesBtn5">Yes</button>
+      <button id="noBtn5">No</button>
+    </div>
+  </div>
+</div>
+  <!-- Page 6 -->
+<div class="page" id="page6" style="display:none; background-color:pink;">
+  <div class="content">
+    <!-- Majhekhane GIF -->
+    <img src="dudu4.gif" alt="love gif" style="width:200px; margin-bottom:20px; border-radius:15px;">
+
+    <!-- Boro lekha -->
+    <h1 style="font-family: 'Dancing Script', cursive; font-size:3rem; color:white; text-shadow: 2px 2px 5px red; margin-bottom:10px;">
+      I LOVE YOU ..NAFuuu
+    </h1>
+
+    <!-- Medium lekha -->
+    <h2 style="font-size:1.5rem; color:white; margin-bottom:10px;">
+      Happy Birthday ,,Pakhi
+    </h2>
+
+    <!-- Chhoto line -->
+    <p style="font-size:0.9rem; color:white; margin-bottom:20px;">
+      Sending all my love to you 💖🥰
+    </p>
+  </div>
+</div>
+
+<script>
+  // Page references
+  const page1 = document.getElementById('page1');
+  const page2 = document.getElementById('page2');
+  const page3 = document.getElementById('page3');
+  const page4 = document.getElementById('page4');
+
+  // ===== Countdown Page 1 =====
+  let count = 5;
+  const countdownEl = document.getElementById('countdown');
+  const interval = setInterval(()=>{
+    count--;
+    if(count>0) countdownEl.textContent = count;
+    else{
+      clearInterval(interval);
+      page1.style.display='none';
+      page2.style.display='flex';
+    }
+  },1000);
+
+  // ===== Page 2 Buttons =====
+const yesBtn = document.getElementById('yesBtn');
+const noBtn = document.getElementById('noBtn');
+yesBtn.disabled = true; // clickable নয়
+yesBtn.style.opacity = 0.5;
+yesBtn.style.backgroundColor = 'red';
+
+noBtn.addEventListener('click', ()=>{
+  page2.style.display = 'none';
+  page3.style.display = 'flex';
+});
+
+// ===== Page 3 Buttons =====
+const yesBtn3 = document.getElementById('yesBtn3');
+const noBtn3 = document.getElementById('noBtn3');
+yesBtn3.disabled = true;
+yesBtn3.style.opacity = 0.5;
+yesBtn3.style.backgroundColor = 'red';
+
+noBtn3.addEventListener('click', ()=>{
+  page3.style.display = 'none';
+  page4.style.display = 'flex';
+});
+
+// ===== Page 4 Buttons =====
+const yesBtn4 = document.getElementById('yesBtn4');
+const noBtn4 = document.getElementById('noBtn4');
+yesBtn4.disabled = true;
+yesBtn4.style.opacity = 0.5;
+yesBtn4.style.backgroundColor = 'red';
+
+noBtn4.addEventListener('click', ()=>{
+  page4.style.display = 'none';
+  page5.style.display = 'flex';
+});
+
+// ===== Page 5 Buttons =====
+ const yesBtn5 = document.getElementById('yesBtn5');
+  const noBtn5 = document.getElementById('noBtn5');
+  let noClickCount = 0;
+  const maxNoClicks = 5;
+
+  // Yes button initially smaller
+  yesBtn5.style.transform = "scale(1)";
+
+  noBtn5.addEventListener('click', ()=>{
+    noClickCount++;
+    let newSize = 1 + noClickCount * 0.2; // Yes button ধীরে ধীরে বড় হবে
+    yesBtn5.style.transform = `scale(${newSize})`;
+
+    if(noClickCount >= maxNoClicks){
+      noBtn5.style.display = 'none'; // No button লুকাবে
+      yesBtn5.style.opacity = 1; // Yes button স্পষ্ট হবে
+    }
+  });
+
+  yesBtn5.addEventListener('click', ()=>{
+    document.getElementById('page5').style.display='none';
+    document.getElementById('page6').style.display='flex'; // Page 6 div HTML এ থাকতে হবে
+  });
+
+// Page 6 references
+const page6 = document.getElementById('page6');
+const noBtn6 = document.getElementById('noBtn6'); // Page 6 এর No button
+
+
+
+// No button logic → Page 7
+noBtn6.addEventListener('click', ()=>{
+  page6.style.display = 'none';
+  page7.style.display = 'flex'; // Page 7 দেখাবে
+});
+
+</script>
+
+</body>
+</html>
